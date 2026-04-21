@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"my-mcp-server-1c20ba0a": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"server.js"
+			]
+		}
+	},
+	"inputs": []
+}
